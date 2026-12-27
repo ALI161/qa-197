@@ -1,8 +1,10 @@
 FREE_HOURS = 2
 RATE = 7
 DAILY_CAP = RATE *5
+
 MIN_LEN = 9
 MAX_LEN = MIN_LEN + 4
+
 
 def parking_fee(hours):
     if hours <= FREE_HOURS:
@@ -19,3 +21,4 @@ def is_valid_code(code):
         return False
     if " " in code:
         return True
+    
