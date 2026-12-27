@@ -1,7 +1,8 @@
 import pytest
-from parking import parking_fee,is_valid_code
+from parking import parking_fee,is_valid_code,member_discount
 
 rate = 7
+
 
 
     
@@ -48,3 +49,20 @@ def test_len_empty_197():
 
 def test_len_space_197():
     assert is_valid_code("ABC ABCABCABC") == True
+
+
+
+
+
+def test_0_view_197():
+    assert member_discount(0) == 0 
+
+def test_5_view_197():
+    assert member_discount(5) == 0
+
+def test_6_view_197():
+    assert member_discount(6) == 10 
+
+def test_15_view_197():
+    assert member_discount(15) == 10 
+
